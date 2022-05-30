@@ -1,5 +1,7 @@
 > [Return to home](Home)
 
+**Table name** : `account`
+
 ## Model  
 
 | Name | Type | Primary Key | Index | Not null | Default value | More informations |
