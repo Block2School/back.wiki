@@ -17,8 +17,8 @@
 - [Pip](PIP)
 - [PyJWT](PIP/PyJWT)
 - [Python](Python)
-- [Python-Dotenv](/PIP/python-dotenv)
-- [Py-Postgresql](/PIP/py-postgresql)
+- [Python-Dotenv](PIP/python-dotenv)
+- [Py-Postgresql](PIP/py-postgresql)
 
 ## R  
 - [Routes](Routes)
