@@ -44,7 +44,16 @@
 - [Unban Response Model](Unban-Response-Model)
 
 # Databases  
-- `Account`
+- [`Account`](Account-Table)
+- [`AccountDetails`](AccountDetails-Table)
+- [`AccountModeration`](AccountModeration-Table)
+- [`AccountPunishment`](AccountPunishment-Table)
+- [`AccountToken`](AccountToken-Table)
+- [`Tutorials`](TutorialsTable)
 
 # PIP  
-- `PyJWT`
+- [PyJWT](PyJWT)
+- [FastAPI](FastAPI)
+- [python-dotenv](python-dotenv)
+- [py-postgresql](py-postgresql)
+- [uvicorn](uvicorn)
