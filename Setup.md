@@ -36,6 +36,8 @@ After that, you need to create a server inside pgAdmin4:
 - User: The user you've just created
 - Password: User's password
 
+_**Don't forget to add your username and password inside the `.env` file**_
+
 Inside of this server, create a database:  
 - Name: Block2School (you'll need to change inside the `.env` the key `PG_DATABASE`
 
