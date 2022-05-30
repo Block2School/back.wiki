@@ -11,7 +11,7 @@
 | username | character varying | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | email | character varying | :white_check_mark: | :white_check_mark: | :white_check_mark: | `null` | |
 | created_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | |
-| updated_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | Automatically update |
+| updated_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | Automatically updated |
 
 ## See also
 [Databases](Databases) wiki page
