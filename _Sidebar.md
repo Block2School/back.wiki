@@ -1,4 +1,5 @@
-# Routes  
+# Sub pages  
+## Routes  
 - [`/login`](Login-Route)
 - [`/user/profile`](User-Profile-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 - [`/tuto/all`](Tuto-All-Route)
@@ -18,7 +19,7 @@
 - [`/admin/tuto/update`](Tutorial-Edit-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 - [`/admin/tuto/toggle`](Tutorial-Toggle-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 
-# Models  
+## Models  
 
 ### Inputs
 - [Ban Model](Ban-Model)
@@ -43,7 +44,7 @@
 - [Tutorial Response List Model](Tutorial-Response-List-Model)
 - [Unban Response Model](Unban-Response-Model)
 
-# Databases  
+## Databases  
 - [`Account`](Account-Table)
 - [`AccountDetails`](AccountDetails-Table)
 - [`AccountModeration`](AccountModeration-Table)
@@ -51,7 +52,7 @@
 - [`AccountToken`](AccountToken-Table)
 - [`Tutorials`](TutorialsTable)
 
-# PIP  
+## PIP  
 - [PyJWT](PyJWT)
 - [FastAPI](FastAPI)
 - [python-dotenv](python-dotenv)
