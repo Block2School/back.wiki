@@ -44,3 +44,6 @@ from database.Name import nameDb
 ## Creating a table inside of PostgreSQL  
 
 See the following instructions [here](Migration)
+
+## List of tables:  
+- [Account](Account-Table)
