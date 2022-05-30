@@ -19,7 +19,29 @@
 - [`/admin/tuto/toggle`](Tutorial-Toggle-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 
 # Models  
-- Login
+
+## Inputs
+- [Ban Model](Ban-Model)
+- [Id Model](ID-Model)
+- [Login Model](Login-Model)
+- [Mod Model](Mod-Model)
+- [Profile Model](Profile-Model)
+- [Tutorial Edit Model](Tutorial-Edit-Model)
+- [Tutorial Model](Tutorial-Model)
+- [Unban Model](Unban-Model)  
+
+## Outputs  
+- [Ban List Response Model](Ban-List-Response-Model)
+- [Banned Response Model](Banned-Response-Model)
+- [Ban Response Model](Ban-Response-Model)
+- [Error Response Model](Error-Response-Model)
+- [Login Response Model](Login-Response-Model)
+- [Profile Response Model](Profile-Response-Model)
+- [Success Response Model](Success-Response-Model)
+- [Toggle Tutorial Response Model](Toggle-Tutorial-Response-Model)
+- [Tutorial Response Model](Tutorial-Response-Model)
+- [Tutorial Response List Model](Tutorial-Response-List-Model)
+- [Unban Response Model](Unban-Response-Model)
 
 # Databases  
 - `Account`
