@@ -1,1 +1,1 @@
-> [Back to home](Home)
+> [Return to home](Home)
