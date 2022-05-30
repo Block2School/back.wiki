@@ -9,3 +9,6 @@
 | is_banned | boolean | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `false` | |
 | created_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | |
 | updated_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | Automatically updated |
+
+## See also  
+[Databases](Databases) wiki page
