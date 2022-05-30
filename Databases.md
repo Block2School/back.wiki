@@ -45,5 +45,10 @@ from database.Name import nameDb
 
 See the following instructions [here](Migration)
 
-## List of tables:  
+## List of existing tables:  
 - [Account](Account-Table)
+- [AccountDetails](AccountDetails-Table)
+- [AccountModeration](AccountModeration-Table)
+- [AccountPunishment](AccountPunishment-Table)
+- [AccountToken](AccountToken-Table)
+- [Tutorials](Tutorials-Table)
