@@ -27,7 +27,7 @@ Once you've installed postgreSQL **9.5**, try to execute `sudo -u postgres psql`
 - If you've edited a file, you need to execute this command: `sudo service postgresql restart`
 
 You can create a user inside of postgresql prompt:  
-CREATE USER username WITH SUPERUSER PASSWORD 'passwordstring';
+`CREATE USER username WITH SUPERUSER PASSWORD 'passwordstring';`
 
 After that, you need to create a server inside pgAdmin4:  
 - Name: As you want
@@ -39,4 +39,9 @@ After that, you need to create a server inside pgAdmin4:
 Inside of this server, create a database:  
 - Name: Block2School (you'll need to change inside the `.env` the key `PG_DATABASE`
 
-After created it, right click on the database and click on `restore`. Then select the `.sql` file you can download
+After created it, right click on the database and click on `restore`. Then select the `.sql` file you can [download here](Databases).  
+Inside the restore options panel, **enable all DO NOT SAVE options**, then click on restore.  
+
+Congratulations, your database is ready to use ! :tada:
+
+You can now launch the script `start.sh`, it will install all PIP requirements, update your database by adding the new tables, columns, etc... before starting the server project.
