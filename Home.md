@@ -15,7 +15,9 @@
 - [Python](Python)
 
 ## R  
+- [Requirements](Requirements)
 - [Routes](Routes)
 
 ## S  
+- [Setup](Setup)
 - [Start the project](Start)
