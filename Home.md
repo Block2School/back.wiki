@@ -1,5 +1,5 @@
 # Block2School Back - Documentation
 
 ## P  
-- [Python](python)
-- [Pip](pip)
+- [Python](Python)
+- [Pip](PIP)
