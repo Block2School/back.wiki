@@ -3,3 +3,6 @@
 
 # Databases  
 - `Account`
+
+# PIP  
+- `PyJWT`
