@@ -20,7 +20,7 @@
 
 # Models  
 
-## Inputs
+### Inputs
 - [Ban Model](Ban-Model)
 - [Id Model](ID-Model)
 - [Login Model](Login-Model)
@@ -30,7 +30,7 @@
 - [Tutorial Model](Tutorial-Model)
 - [Unban Model](Unban-Model)  
 
-## Outputs  
+### Outputs  
 - [Ban List Response Model](Ban-List-Response-Model)
 - [Banned Response Model](Banned-Response-Model)
 - [Ban Response Model](Ban-Response-Model)
