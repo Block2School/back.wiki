@@ -43,7 +43,7 @@ from database.Name import nameDb
 
 ## Creating a table inside of PostgreSQL  
 
-See the following instructions [here](Migration)
+See the following instructions [here](Migration#how-to-make-a-migration)
 
 ## List of existing tables:  
 - [Account](Account-Table)
