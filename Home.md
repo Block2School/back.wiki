@@ -18,4 +18,3 @@
 
 ## S  
 - [Setup](Setup)
-- [Start the project](Start)
