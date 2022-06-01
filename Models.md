@@ -20,5 +20,27 @@ _Replace `Name` by the name of your model_
 
 ### Inputs  
 - [Ban Model](Ban-Model)
+- [Category Model](Category-Model)
+- [Category Name Model](Category-Name-Model)
+- [ID Model](ID-Model)
+- [Login Model](Login-Model)
+- [Mod Model](Mod-Model)
+- [Profile Model](Profile-Model)
+- [Tutorial Edit Model](Tutorial-Edit-Model)
+- [Tutorial Model](Tutorial-Model)
+- [Unban Model](Unban-Model)
 
-### Outputs
+### Outputs  
+- [Ban List Response Model](Ban-List-Response-Model)
+- [Banned Response Model](Banned-Response-Model)
+- [Ban Response Model](Ban-Response-Model)
+- [Category Response List Model](Category-Response-List-Model)
+- [Category Response Model](Category-Response-Model)
+- [Error Response Model](Error-Response-Model)
+- [Login Response Model](Login-Response-Model)
+- [Profile Response Model](Profile-Response-Model)
+- [Success Response Model](Success-Response-Model)
+- [Toggle Tutorial Response Model](Toggle-Tutorial-Response-Model)
+- [Tutorial Response List Model](Tutorial-Response-List-Model)
+- [Tutorial Response Model](Tutorial-Response-Model)
+- [Unban Response Model](Unban-Response-Model)
