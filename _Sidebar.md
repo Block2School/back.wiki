@@ -4,6 +4,7 @@
 - [`/user/profile`](User-Profile-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 - [`/tuto/all`](Tuto-All-Route)
 - [`/tuto/<id>`](Tuto-ID-Route)
+- [`/tuto/category/all`](Tuto-Get-All-Categories-Route)
 - [`/tuto/category/<category>`](Tuto-Get-By-Category-Route)
 - [`/tuto/scoreboard/<id>`](Tuto-Get-Scoreboard-ID-Route)
 - [`/tuto/success/<id>`](Tuto-Get-Success-ID-Route)
