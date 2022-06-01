@@ -19,6 +19,9 @@
 - [`/admin/tuto/create`](Tutorial-Creation-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 - [`/admin/tuto/update`](Tutorial-Edit-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 - [`/admin/tuto/toggle`](Tutorial-Toggle-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
+- [`/admin/category/create`](Category-Create-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
+- [`/admin/category/update`](Category-Update-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
+- [`/admin/category/delete`](Category-Delete-Route) <img src="https://imgs.search.brave.com/vhmSrkP57Oe_Jhr3vZ_W66oKYbPwxgKd3RDx_exngkM/rs:fit:1200:1200:1/g:ce/aHR0cDovL2NsaXBh/cnQtbGlicmFyeS5j/b20vaW1nLzE5NDQ0/NTMucG5n" width="10">
 
 ## Models  
 
@@ -31,6 +34,8 @@
 - [Tutorial Edit Model](Tutorial-Edit-Model)
 - [Tutorial Model](Tutorial-Model)
 - [Unban Model](Unban-Model)  
+- [Category Model](Category-Model)  
+- [Category Name Model](Category-Name-Model)  
 
 ### Outputs  
 - [Ban List Response Model](Ban-List-Response-Model)
@@ -44,6 +49,8 @@
 - [Tutorial Response Model](Tutorial-Response-Model)
 - [Tutorial Response List Model](Tutorial-Response-List-Model)
 - [Unban Response Model](Unban-Response-Model)
+- [Category Response Model](Category-Response-Model)
+- [Category Response List Model](Category-Response-List-Model)
 
 ## Databases  
 - [`Account`](Account-Table)
@@ -52,6 +59,7 @@
 - [`AccountPunishment`](AccountPunishment-Table)
 - [`AccountToken`](AccountToken-Table)
 - [`Tutorials`](TutorialsTable)
+- [`Category`](CategoryTable)
 
 ## PIP  
 - [PyJWT](PyJWT)
