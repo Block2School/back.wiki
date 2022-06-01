@@ -12,7 +12,6 @@
 
 ## P  
 - [Pip](PIP)
-- [Python](Python)
 
 ## R  
 - [Requirements](Requirements)
