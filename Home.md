@@ -14,7 +14,6 @@
 - [Pip](PIP)
 
 ## R  
-- [Requirements](Requirements)
 - [Routes](Routes)
 
 ## S  
