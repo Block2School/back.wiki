@@ -4,4 +4,4 @@
 
 | Endpoint | Request |
 | --- | --- |
-| [`/login`](LoginRoute) | POST |
+| [`/login`](Login-Route) | POST |
