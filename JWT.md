@@ -1,8 +1,8 @@
 > [Return to home](Home)
 
-## Définition  
+## Definition  
 
-**Un token JWT est créé lors de la requête à l'endpoint [`/login`](Login-Route)**  
+**A JWT is created when calling the endpoint [`/login`](Login-Route)**  
 
 | Key | Type | Comments |
 | --- | --- | --- |
