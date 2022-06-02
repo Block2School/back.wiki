@@ -17,4 +17,8 @@ The JWT is decrypted and check if it's expired or not.
 
 ## Mod JWT
 
-The Mod JWT is like the JWT but it will also check inside the 
+The Mod JWT is like the JWT but it will also check inside the [Account Moderation Table](AccountModeration-Table) if the user has moderation type `1`.
+
+## Admin JWT
+
+The Admin JWT is like the JWT but it will also check inside the [Account Moderation Table](AccountModeration-Table) if the user has moderation type `2`.
