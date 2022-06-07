@@ -58,9 +58,9 @@
 - [`AccountModeration`](AccountModeration-Table)
 - [`AccountPunishment`](AccountPunishment-Table)
 - [`AccountToken`](AccountToken-Table)
-- [`Tutorials`](TutorialsTable)
-- [`Category`](CategoryTable)
-- [`AccountTutorialCompletion`](AccountTutorialCompletionTable)
+- [`Tutorials`](Tutorials-Table)
+- [`Category`](Category-Table)
+- [`AccountTutorialCompletion`](AccountTutorialCompletion-Table)
 
 ## PIP  
 - [PyJWT](PyJWT)
