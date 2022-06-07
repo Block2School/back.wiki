@@ -60,6 +60,7 @@
 - [`AccountToken`](AccountToken-Table)
 - [`Tutorials`](TutorialsTable)
 - [`Category`](CategoryTable)
+- [`AccountTutorialCompletion`](AccountTutorialCompletionTable)
 
 ## PIP  
 - [PyJWT](PyJWT)
