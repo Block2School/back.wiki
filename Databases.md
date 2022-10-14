@@ -11,7 +11,7 @@ Here are the 2 basics rules for tables python files:
 
 **Each table file must be inside a class and have the following lines:**  
 ```python3
-import postgresql
+import pymysql
 from database.Database import db
 
 class NameDatabase():
@@ -27,9 +27,14 @@ Inside of the class, you can create methods for fetch, insert, delete, update, .
 
 ```python3
 def my_function(self, arg1: any) -> any:
-   prepare = self.db.prepare('SELECT col1, col2 FROM my_table WHERE col3 = $1')
-   result = prepare(arg1)
-   return result
+   prepare = "INSERT INTO `table` (`col1`, `col2`) VALUES (%s, %s)"
+   try:
+        with self.db.cursor() as cursor:
+            cursor.execute(prepare, (value1, value2))
+        self.db.commit()
+    except Exception as e:
+        print("e => ",e)
+        return False
 ```
 
 It's a mandatory to use `self.db.prepare` method to avoid SQL injection. Replace all `any` type by the type of your parameter and your returning method type.  
@@ -54,3 +59,4 @@ See the following instructions [here](Migration#how-to-make-a-migration)
 - [Tutorials](Tutorials-Table)
 - [Category](Category-Table)
 - [AccountTutorialCompletion](AccountTutorialCompletion-Table)
+- [UserTutorialScore](UserTutorialScore-Table)
