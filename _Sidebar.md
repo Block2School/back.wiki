@@ -61,6 +61,7 @@
 - [`Tutorials`](Tutorials-Table)
 - [`Category`](Category-Table)
 - [`AccountTutorialCompletion`](AccountTutorialCompletion-Table)
+- [`UserTutorialScore`](UserTutorialScore-Table)
 
 ## PIP  
 - [PyJWT](PyJWT)
