@@ -6,7 +6,7 @@
 
 | Name | Type | Primary Key | Index | Not null | Default value | More informations |
 | --- | --- | --- | --- | --- | --- | --- |
-| uuid | character varying | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | |
+| uuid | character varying | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | tutorial_id | integer | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | language | character varying | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | characters | integer | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
