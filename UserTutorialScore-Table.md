@@ -14,5 +14,7 @@
 | created_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | |
 | updated_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | Automatically updated |
 
+Unique constraint with `uuid`, `tutorial_id` and `language`
+
 ## See also  
 [Databases](Databases) wiki page
