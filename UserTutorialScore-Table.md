@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | uuid | character varying | :white_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | |
 | tutorial_id | integer | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
-| language | string | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
+| language | character varying | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | characters | integer | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | lines | integer | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | | |
 | created_at | timestamp | :white_check_mark: | :white_check_mark: | :heavy_check_mark: | `now()` | |
