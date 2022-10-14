@@ -67,5 +67,5 @@
 - [PyJWT](PyJWT)
 - [FastAPI](FastAPI)
 - [python-dotenv](python-dotenv)
-- [py-postgresql](py-postgresql)
+- [PyMySQL](PyMySQL)
 - [uvicorn](uvicorn)
